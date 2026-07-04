@@ -18,10 +18,13 @@
     /* Only including base es libs (no doms) */
     "lib": ["es2022"],
     /* Working dir settings */
-    // "rootDir": "./src/",
-    // "baseUrl": "./",
+    "rootDir": "./src/",
     "paths": {
       "@/*": ["./src/*"]
-    }
-  }
+    },
+    /* Includes @types packages here (required in TS 6.0+) */
+    "types": ["node", "dotenv-safe"]
+  },
+  "include": ["./src/**/*"],
+  "exclude": ["node_modules", "dist"]
 }
